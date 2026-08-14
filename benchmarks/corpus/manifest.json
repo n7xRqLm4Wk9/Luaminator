@@ -1,0 +1,274 @@
+{
+  "baseline_version": "4.2.1",
+  "cases": [
+    {
+      "categories": [
+        "small-program"
+      ],
+      "dialects": [
+        "lua51",
+        "luau"
+      ],
+      "expected_stdout": "small\t42\n",
+      "id": "small",
+      "path": "shared/small.lua",
+      "sha256": "8e160e580b6ff058f8c88ee9faf18a84d3020cf883877fbaf76937177433648a",
+      "timeout_seconds": 5.0
+    },
+    {
+      "categories": [
+        "realistic-program",
+        "tables",
+        "loops"
+      ],
+      "dialects": [
+        "lua51",
+        "luau"
+      ],
+      "expected_stdout": "checkout\t1238\t137\t3\t17\t6\t4\n",
+      "id": "realistic",
+      "path": "shared/realistic.lua",
+      "sha256": "cb26ab7df3888c4379625bd489b7d0bb959b8b854616174cc4808eb4418dc0ce",
+      "timeout_seconds": 5.0
+    },
+    {
+      "categories": [
+        "deeply-nested-code",
+        "unusual-control-flow"
+      ],
+      "dialects": [
+        "lua51",
+        "luau"
+      ],
+      "expected_stdout": "deep\t56\t0\n",
+      "id": "deep-nesting",
+      "path": "shared/deep_nesting.lua",
+      "sha256": "81c3e610dacc0af4a0bc507f425e021f29a1e01b5816ac97809237fff9e9aeda",
+      "timeout_seconds": 5.0
+    },
+    {
+      "categories": [
+        "closures",
+        "upvalues",
+        "nested-functions"
+      ],
+      "dialects": [
+        "lua51",
+        "luau"
+      ],
+      "expected_stdout": "closures\t12\t15\t3\t14\t7\n",
+      "id": "closures-upvalues",
+      "path": "shared/closures_upvalues.lua",
+      "sha256": "0df30283db4d2aa049f10e22702e716dbed5d0f755b792faae4f4d1ce9fa8c06",
+      "timeout_seconds": 5.0
+    },
+    {
+      "categories": [
+        "varargs",
+        "multiple-returns"
+      ],
+      "dialects": [
+        "lua51",
+        "luau"
+      ],
+      "expected_stdout": "args\t3\t12\t3\t4\t5\n",
+      "id": "varargs",
+      "path": "shared/varargs.lua",
+      "sha256": "ddc4999650128a12179e6c01cd357515842061e9185c05ddbbd52931dc338813",
+      "timeout_seconds": 5.0
+    },
+    {
+      "categories": [
+        "multiple-returns",
+        "tail-calls",
+        "forced-vm"
+      ],
+      "dialects": [
+        "lua51",
+        "luau"
+      ],
+      "expected_stdout": "returns\t10\t11\t12\n",
+      "id": "multiple-returns",
+      "path": "shared/multiple_returns.lua",
+      "sha256": "66b4a742f6156c2c5f26f1ff590aff513f4ad9a67f6e8e6f9a18da785ab2fde6",
+      "timeout_seconds": 5.0
+    },
+    {
+      "categories": [
+        "recursion",
+        "nested-functions"
+      ],
+      "dialects": [
+        "lua51",
+        "luau"
+      ],
+      "expected_stdout": "recursion\t5040\ttrue\ttrue\n",
+      "id": "recursion",
+      "path": "shared/recursion.lua",
+      "sha256": "59d963db0c7d1055185dba2c786605fcde9f68901501b24c99b72524ede67ba6",
+      "timeout_seconds": 5.0
+    },
+    {
+      "categories": [
+        "loops",
+        "unusual-control-flow",
+        "forced-vm"
+      ],
+      "dialects": [
+        "lua51",
+        "luau"
+      ],
+      "expected_stdout": "loops\t24\t5\n",
+      "id": "loops",
+      "path": "shared/loops.lua",
+      "sha256": "7dcd4463a4282b45113db38bc22c9740f67541ff28b9d04a43e2b5c381942ea3",
+      "timeout_seconds": 5.0
+    },
+    {
+      "categories": [
+        "metamethods",
+        "tables"
+      ],
+      "dialects": [
+        "lua51",
+        "luau"
+      ],
+      "expected_stdout": "metamethods\t7:10\t21:30\n",
+      "id": "metamethods",
+      "path": "shared/metamethods.lua",
+      "sha256": "0fa9e1916a5e2dcf45ea31827d8033fb5b1dc79ad61c86924a377d06574f2605",
+      "timeout_seconds": 5.0
+    },
+    {
+      "categories": [
+        "unusual-control-flow",
+        "loops"
+      ],
+      "dialects": [
+        "lua51",
+        "luau"
+      ],
+      "expected_stdout": "flow\t704\t9\n",
+      "id": "unusual-control-flow",
+      "path": "shared/unusual_control_flow.lua",
+      "sha256": "beacaa5733e431ad51f22533e9a06a11812a784ec10eec5a4e2b8f614ee0a3e7",
+      "timeout_seconds": 5.0
+    },
+    {
+      "categories": [
+        "numeric-edge-cases"
+      ],
+      "dialects": [
+        "lua51",
+        "luau"
+      ],
+      "expected_stdout": {
+        "lua51": "numbers\ttrue\ttrue\tfalse\ttrue\ttrue\ttrue\n",
+        "luau": "numbers\ttrue\ttrue\ttrue\ttrue\ttrue\ttrue\n"
+      },
+      "id": "numeric-edges",
+      "path": "shared/numeric_edges.lua",
+      "sha256": "770278616a38d4d14b4683e06abd1c6c1bd3adc0ce2e0aab4386b9708ff01943",
+      "timeout_seconds": 5.0
+    },
+    {
+      "categories": [
+        "strings",
+        "escapes"
+      ],
+      "dialects": [
+        "lua51",
+        "luau"
+      ],
+      "expected_stdout": "strings\t21\t28\t4\t0\t1\t127\t255\n",
+      "id": "strings-escapes",
+      "path": "shared/strings_escapes.lua",
+      "sha256": "df9e2ad0d7ca2b434c02ea239931655c5b3a94449b9537349677fbc06e827d6a",
+      "timeout_seconds": 5.0
+    },
+    {
+      "categories": [
+        "nested-functions",
+        "closures",
+        "upvalues",
+        "forced-vm"
+      ],
+      "dialects": [
+        "lua51",
+        "luau"
+      ],
+      "expected_stdout": "nested\t17\t15\n",
+      "id": "nested-functions",
+      "path": "shared/nested_functions.lua",
+      "sha256": "c60389663af41d1098980ac77675ccd8700d88ab34eaca26f9320eaa50458e7a",
+      "timeout_seconds": 5.0
+    },
+    {
+      "categories": [
+        "runtime-workload",
+        "loops",
+        "forced-vm"
+      ],
+      "dialects": [
+        "lua51",
+        "luau"
+      ],
+      "expected_stdout": "workload\t1608839\n",
+      "id": "runtime-workload",
+      "path": "shared/runtime_workload.lua",
+      "sha256": "082ba8d3b09ebe474ccbf3154745aab76fec2c6f5594c8f88059887b20dab981",
+      "timeout_seconds": 10.0
+    },
+    {
+      "categories": [
+        "tamper-smoke",
+        "loops",
+        "forced-vm"
+      ],
+      "dialects": [
+        "lua51",
+        "luau"
+      ],
+      "expected_stdout": "tamper\t30\n",
+      "id": "tamper-vm",
+      "path": "shared/tamper_vm.lua",
+      "sha256": "80fe9f6a86fc59565ec8bee6cda07a4dee6fddebda85ea5afecdbb78746905cc",
+      "timeout_seconds": 5.0
+    },
+    {
+      "categories": [
+        "luau-types",
+        "loops",
+        "unusual-control-flow",
+        "forced-vm"
+      ],
+      "dialects": [
+        "luau"
+      ],
+      "expected_stdout": "typed\t36\n",
+      "id": "luau-typed-continue",
+      "path": "luau/typed_continue.luau",
+      "sha256": "8f11d3b4b83b46b024c4c3f783a3ffbe140c90af5450412133c5df5f7ef1b373",
+      "timeout_seconds": 5.0
+    },
+    {
+      "categories": [
+        "luau-types",
+        "realistic-program",
+        "tables",
+        "loops"
+      ],
+      "dialects": [
+        "luau"
+      ],
+      "expected_stdout": "typed-table\t31\tabg\n",
+      "id": "luau-typed-tables",
+      "path": "luau/typed_tables.luau",
+      "sha256": "59258ea1dc70ebae8bda05d8a64ec93351c20a4b6dab251724b503e33d12f877",
+      "timeout_seconds": 5.0
+    }
+  ],
+  "description": "Immutable correctness and performance corpus for the Luaminator 4.2.1 baseline.",
+  "format": 1,
+  "tamper_case": "tamper-vm"
+}

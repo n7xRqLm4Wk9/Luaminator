@@ -1,0 +1,554 @@
+{
+  "benchmark": "packing",
+  "comparison": {
+    "compile_delta_percent": -7.03644124220747,
+    "direct_source_delta_percent": 6.075329420453213,
+    "final_output_delta_percent": 4.7408089292906075,
+    "runtime": {
+      "lua51": {
+        "first_call_delta_percent": 68.89952153110046,
+        "memory_delta_percent": 0.07564296520423675,
+        "repeated_call_delta_percent": -10.794382728987628,
+        "wall_delta_percent": 8.084456836062536
+      },
+      "luau": {
+        "first_call_delta_percent": 42.42244198662186,
+        "memory_delta_percent": 1.7440225035161738,
+        "repeated_call_delta_percent": -21.311920189948296,
+        "wall_delta_percent": 20.104896223554736
+      }
+    },
+    "structural_recovery_delta": 0
+  },
+  "release": "4.2.2",
+  "run": {
+    "elapsed_seconds": 3.090941,
+    "finished_at": "2026-08-14T06:57:47.366290+00:00",
+    "iterations": 10,
+    "started_at": "2026-08-14T06:57:44.275349+00:00"
+  },
+  "runtimes": {
+    "lua51": {
+      "available": true,
+      "dialect": "lua51",
+      "label": "PUC Lua 5.1.5",
+      "path": "/tmp/luaminator-runtimes/bin/lua5.1",
+      "probe": [
+        "Lua 5.1.5  Copyright (C) 1994-2012 Lua.org, PUC-Rio"
+      ],
+      "sha256": "70ff6c2ba7b1d48218a278742c675ddf5e9d5a2073519bcc2fcc3da5f164eb40",
+      "unavailable_reason": null
+    },
+    "luau": {
+      "available": true,
+      "dialect": "luau",
+      "label": "Luau 0.733",
+      "path": "/tmp/luaminator-runtimes/bin/luau",
+      "probe": [
+        "Usage: /tmp/luaminator-runtimes/bin/luau [options] [file list] [-a] [arg list]",
+        "",
+        "When file list is omitted, an interactive REPL is started instead.",
+        "",
+        "Available options:",
+        "  --coverage: collect code coverage while running the code and output results to coverage.out",
+        "  --counters: collect native counters data while running the code and output results to callgrind.out",
+        "  -h, --help: Display this usage message.",
+        "  -i, --interactive: Run an interactive REPL after executing the last script specified.",
+        "  -O<n>: compile with optimization level n (default 1, n should be between 0 and 2).",
+        "  -g<n>: compile with debug level n (default 1, n should be between 0 and 2).",
+        "  --profile[=N]: profile the code using N Hz sampling (default 10000) and output results to profile.out"
+      ],
+      "sha256": "59878d59ff4dff4b4835d708449281deee8986accd41982525da6cdba68fb341",
+      "unavailable_reason": null
+    }
+  },
+  "schema_version": 1,
+  "status": "pass",
+  "target": {
+    "engine_fingerprint_sha256": "5d814ef6f3447195557f921ed51227c2e4f9f71ebe636c076fb1be5985ceb843",
+    "matched_profile_note": "The benchmark patches only packed_bytecode on the same generated profile; dispatcher, encodings, integrity, opcodes, records, and source program remain matched.",
+    "source_sha256": "d5e91982b7c2829bbf5353521428b8245dd32750e35e2b7bb86249955d79bb96"
+  },
+  "variants": [
+    {
+      "cache_assignment_count": 0,
+      "code_words": 729,
+      "compile_ms": 557.020611,
+      "decode_counts": {
+        "lua51": {
+          "called_41_times": 0,
+          "never_called": 0
+        },
+        "luau": {
+          "called_41_times": 0,
+          "never_called": 0
+        }
+      },
+      "direct_source_bytes": 25727,
+      "final_output_bytes": 52143,
+      "packed_blob_bytes": 966,
+      "profile": "family:auto/execution:inline/bucket/while/block/stack:down/opcode:raw/operand:raw/register:raw/code:table/bootstrap:iife/decoys:6/integrity:rolling",
+      "representation": "table",
+      "runtime": {
+        "lua51": {
+          "errors": [],
+          "first_call_ms": {
+            "median": 0.20900000000000002,
+            "samples": [
+              0.34,
+              0.221,
+              0.196,
+              0.222,
+              0.258,
+              0.196,
+              0.225,
+              0.197,
+              0.197,
+              0.196
+            ]
+          },
+          "peak_rss_kib": {
+            "median": 2644.0,
+            "samples": [
+              2644,
+              2628,
+              2604,
+              2656,
+              2644,
+              2684,
+              2584,
+              2656,
+              2604,
+              2652
+            ]
+          },
+          "repeated_call_ms": {
+            "median": 0.059637499999999996,
+            "samples": [
+              0.0591,
+              0.071675,
+              0.060675,
+              0.059375,
+              0.0599,
+              0.0608,
+              0.05815,
+              0.058775,
+              0.060075,
+              0.0585
+            ]
+          },
+          "result_values": [
+            [
+              "16293",
+              "651793"
+            ],
+            [
+              "16293",
+              "651793"
+            ],
+            [
+              "16293",
+              "651793"
+            ],
+            [
+              "16293",
+              "651793"
+            ],
+            [
+              "16293",
+              "651793"
+            ],
+            [
+              "16293",
+              "651793"
+            ],
+            [
+              "16293",
+              "651793"
+            ],
+            [
+              "16293",
+              "651793"
+            ],
+            [
+              "16293",
+              "651793"
+            ],
+            [
+              "16293",
+              "651793"
+            ]
+          ],
+          "status": "pass",
+          "wall_ms": {
+            "median": 6.424773,
+            "samples": [
+              8.730507,
+              7.04379,
+              7.124815,
+              6.307174,
+              6.336795,
+              6.286945,
+              6.466386,
+              6.473053,
+              6.38316,
+              6.373381
+            ]
+          }
+        },
+        "luau": {
+          "errors": [],
+          "first_call_ms": {
+            "median": 0.13464099993143464,
+            "samples": [
+              0.14475799980573356,
+              0.13256299962449702,
+              0.13418699973044568,
+              0.16674800008331658,
+              0.1591940003891068,
+              0.13347499998417334,
+              0.13274799994178466,
+              0.13217500008977368,
+              0.1350950001324236,
+              0.13960699970994028
+            ]
+          },
+          "peak_rss_kib": {
+            "median": 7110.0,
+            "samples": [
+              7112,
+              7180,
+              7124,
+              7008,
+              7116,
+              7024,
+              7108,
+              7112,
+              7056,
+              7072
+            ]
+          },
+          "repeated_call_ms": {
+            "median": 0.04501207499743032,
+            "samples": [
+              0.045701350006766006,
+              0.044456550006088946,
+              0.045112025009075296,
+              0.045573024999612244,
+              0.04502514999558116,
+              0.04414654999891354,
+              0.04483837499265064,
+              0.04542957500461853,
+              0.04466802499791811,
+              0.044998999999279476
+            ]
+          },
+          "result_values": [
+            [
+              "16293",
+              "651793"
+            ],
+            [
+              "16293",
+              "651793"
+            ],
+            [
+              "16293",
+              "651793"
+            ],
+            [
+              "16293",
+              "651793"
+            ],
+            [
+              "16293",
+              "651793"
+            ],
+            [
+              "16293",
+              "651793"
+            ],
+            [
+              "16293",
+              "651793"
+            ],
+            [
+              "16293",
+              "651793"
+            ],
+            [
+              "16293",
+              "651793"
+            ],
+            [
+              "16293",
+              "651793"
+            ]
+          ],
+          "status": "pass",
+          "wall_ms": {
+            "median": 9.7675585,
+            "samples": [
+              9.80126,
+              9.786055,
+              9.713707,
+              9.637057,
+              10.451995,
+              9.636196,
+              9.704814,
+              10.070285,
+              9.749062,
+              9.887204
+            ]
+          }
+        }
+      },
+      "structural": {
+        "canonical_fingerprint": "858090895960bb7c5034581e8946e25faeaec4b104fbf57c842f459f528d10a2",
+        "code_words_recovered": 729,
+        "instruction_boundaries_recovered": 186,
+        "packing_recovered": false
+      }
+    },
+    {
+      "cache_assignment_count": 1,
+      "code_words": 729,
+      "compile_ms": 517.826183,
+      "decode_counts": {
+        "lua51": {
+          "called_41_times": 1,
+          "never_called": 0
+        },
+        "luau": {
+          "called_41_times": 1,
+          "never_called": 0
+        }
+      },
+      "direct_source_bytes": 27290,
+      "final_output_bytes": 54615,
+      "packed_blob_bytes": 966,
+      "profile": "family:auto/execution:inline/bucket/while/block/stack:down/opcode:raw/operand:raw/register:raw/code:packed/bootstrap:iife/decoys:6/integrity:rolling",
+      "representation": "packed",
+      "runtime": {
+        "lua51": {
+          "errors": [],
+          "first_call_ms": {
+            "median": 0.353,
+            "samples": [
+              0.395,
+              0.356,
+              0.345,
+              0.338,
+              0.375,
+              0.35,
+              0.501,
+              0.416,
+              0.325,
+              0.321
+            ]
+          },
+          "peak_rss_kib": {
+            "median": 2646.0,
+            "samples": [
+              2492,
+              2656,
+              2652,
+              2640,
+              2596,
+              2680,
+              2660,
+              2532,
+              2648,
+              2644
+            ]
+          },
+          "repeated_call_ms": {
+            "median": 0.0532,
+            "samples": [
+              0.05405,
+              0.054075,
+              0.05295,
+              0.05265,
+              0.052625,
+              0.05345,
+              0.05285,
+              0.054775,
+              0.046025,
+              0.091575
+            ]
+          },
+          "result_values": [
+            [
+              "16293",
+              "651793"
+            ],
+            [
+              "16293",
+              "651793"
+            ],
+            [
+              "16293",
+              "651793"
+            ],
+            [
+              "16293",
+              "651793"
+            ],
+            [
+              "16293",
+              "651793"
+            ],
+            [
+              "16293",
+              "651793"
+            ],
+            [
+              "16293",
+              "651793"
+            ],
+            [
+              "16293",
+              "651793"
+            ],
+            [
+              "16293",
+              "651793"
+            ],
+            [
+              "16293",
+              "651793"
+            ]
+          ],
+          "status": "pass",
+          "wall_ms": {
+            "median": 6.944181,
+            "samples": [
+              7.764092,
+              6.902795,
+              6.867835,
+              6.945853,
+              8.305551,
+              7.522456,
+              6.942509,
+              6.89192,
+              6.640832,
+              8.172966
+            ]
+          }
+        },
+        "luau": {
+          "errors": [],
+          "first_call_ms": {
+            "median": 0.19175900001755508,
+            "samples": [
+              0.16032199982873863,
+              0.2667570001904096,
+              0.26380400004200055,
+              0.280935999853682,
+              0.30919999971956713,
+              0.19427000006544404,
+              0.16349099996659788,
+              0.1621569999770145,
+              0.18924799996966613,
+              0.15720200008217944
+            ]
+          },
+          "peak_rss_kib": {
+            "median": 7234.0,
+            "samples": [
+              7240,
+              7272,
+              7272,
+              7212,
+              7132,
+              7216,
+              7228,
+              7120,
+              7288,
+              7296
+            ]
+          },
+          "repeated_call_ms": {
+            "median": 0.0354191374981383,
+            "samples": [
+              0.0352355750010247,
+              0.035602699995251896,
+              0.05808354999317089,
+              0.049929575004625804,
+              0.05502722500523305,
+              0.046159249995980645,
+              0.03408825000406068,
+              0.033716400002958835,
+              0.032037624998793035,
+              0.03429312499747539
+            ]
+          },
+          "result_values": [
+            [
+              "16293",
+              "651793"
+            ],
+            [
+              "16293",
+              "651793"
+            ],
+            [
+              "16293",
+              "651793"
+            ],
+            [
+              "16293",
+              "651793"
+            ],
+            [
+              "16293",
+              "651793"
+            ],
+            [
+              "16293",
+              "651793"
+            ],
+            [
+              "16293",
+              "651793"
+            ],
+            [
+              "16293",
+              "651793"
+            ],
+            [
+              "16293",
+              "651793"
+            ],
+            [
+              "16293",
+              "651793"
+            ]
+          ],
+          "status": "pass",
+          "wall_ms": {
+            "median": 11.731316,
+            "samples": [
+              11.090327,
+              13.773158,
+              13.573943,
+              11.841201,
+              14.254043,
+              12.358703,
+              11.621431,
+              9.252783,
+              9.741232,
+              9.249135
+            ]
+          }
+        }
+      },
+      "structural": {
+        "canonical_fingerprint": "858090895960bb7c5034581e8946e25faeaec4b104fbf57c842f459f528d10a2",
+        "code_words_recovered": 729,
+        "instruction_boundaries_recovered": 186,
+        "packing_recovered": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "compile": {
+    "passed": true
+  },
+  "differential": {
+    "checks": 55,
+    "passed": true
+  },
+  "fuzz": {
+    "checks": 400,
+    "passed": true
+  },
+  "metamorphic": {
+    "checks": 750,
+    "passed": true
+  },
+  "ruff": {
+    "passed": true
+  },
+  "unit": {
+    "checks": 202,
+    "passed": true
+  }
+}

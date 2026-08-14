@@ -1,0 +1,52 @@
+app = "replace-with-your-unique-app-name"
+primary_region = "cdg"
+kill_signal = "SIGTERM"
+kill_timeout = "30s"
+
+[build]
+  dockerfile = "Dockerfile"
+
+[env]
+  PORT = "8080"
+  DEFAULT_CONFIG = "normal"
+  DEFAULT_VM_FAMILY = "auto"
+  BOT_OWNER_ID = "1271121429295005776"
+  DISCORD_PUBLIC_KEY = "165f280684f5386f0fe2b0d01fef5ad4189a418f2ea20d2bc7a0c1542de165e9"
+  CONFIG_STORE_PATH = "/data/user_configs.json"
+  VM_FAMILY_STORE_PATH = "/data/user_vm_families.json"
+  COOLDOWN_STORE_PATH = "/data/cooldowns.json"
+  BLACKLIST_STORE_PATH = "/data/blacklist.json"
+  USAGE_STATS_PATH = "/data/usage_stats.json"
+  MAX_CONCURRENT_JOBS = "1"
+  JOB_TIMEOUT_SECONDS = "60"
+  JOB_MEMORY_MB = "320"
+  LURITH_ENVIRONMENT_ASSERTIONS = "off"
+  LOG_LEVEL = "INFO"
+
+[[mounts]]
+  source = "lurith_data"
+  destination = "/data"
+  initial_size = "1gb"
+
+[http_service]
+  internal_port = 8080
+  force_https = true
+  auto_stop_machines = "off"
+  auto_start_machines = true
+  min_machines_running = 1
+
+  [http_service.concurrency]
+    type = "requests"
+    soft_limit = 20
+    hard_limit = 30
+
+  [[http_service.checks]]
+    grace_period = "30s"
+    interval = "15s"
+    method = "GET"
+    path = "/healthz"
+    timeout = "5s"
+
+[[vm]]
+  size = "shared-cpu-1x"
+  memory = "1gb"

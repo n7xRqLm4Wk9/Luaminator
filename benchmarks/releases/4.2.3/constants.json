@@ -1,0 +1,921 @@
+{
+  "release": "4.2.3",
+  "run": {
+    "elapsed_seconds": 3.424022,
+    "finished_at": "2026-08-14T11:27:48.745540+00:00",
+    "started_at": "2026-08-14T11:27:45.321518+00:00"
+  },
+  "runtimes": {
+    "lua51": {
+      "available": true,
+      "dialect": "lua51",
+      "label": "PUC Lua 5.1.5",
+      "path": "/tmp/lurith-runtimes/bin/lua5.1",
+      "probe": [
+        "Lua 5.1.5  Copyright (C) 1994-2012 Lua.org, PUC-Rio"
+      ],
+      "sha256": "70ff6c2ba7b1d48218a278742c675ddf5e9d5a2073519bcc2fcc3da5f164eb40",
+      "unavailable_reason": null
+    },
+    "luau": {
+      "available": true,
+      "dialect": "luau",
+      "label": "Luau 0.733",
+      "path": "/tmp/lurith-runtimes/luau/luau",
+      "probe": [
+        "Usage: /tmp/lurith-runtimes/luau/luau [options] [file list] [-a] [arg list]",
+        "",
+        "When file list is omitted, an interactive REPL is started instead.",
+        "",
+        "Available options:",
+        "  --coverage: collect code coverage while running the code and output results to coverage.out",
+        "  --counters: collect native counters data while running the code and output results to callgrind.out",
+        "  -h, --help: Display this usage message.",
+        "  -i, --interactive: Run an interactive REPL after executing the last script specified.",
+        "  -O<n>: compile with optimization level n (default 1, n should be between 0 and 2).",
+        "  -g<n>: compile with debug level n (default 1, n should be between 0 and 2).",
+        "  --profile[=N]: profile the code using N Hz sampling (default 10000) and output results to profile.out"
+      ],
+      "sha256": "59878d59ff4dff4b4835d708449281deee8986accd41982525da6cdba68fb341",
+      "unavailable_reason": null
+    }
+  },
+  "scenarios": [
+    {
+      "compile_ms": 409.911024,
+      "config": "medium",
+      "direct_vm_scan": [
+        {
+          "category": "string",
+          "matching_literal_count": 1,
+          "recovered": true,
+          "representation": "plain decoded string literal",
+          "target_id": "alpha"
+        },
+        {
+          "category": "repeated-string",
+          "matching_literal_count": 1,
+          "recovered": true,
+          "representation": "plain decoded string literal",
+          "target_id": "alpha-repeated"
+        },
+        {
+          "category": "large-string",
+          "matching_literal_count": 1,
+          "recovered": true,
+          "representation": "plain decoded string literal",
+          "target_id": "large"
+        },
+        {
+          "category": "escaped-string",
+          "matching_literal_count": 1,
+          "recovered": true,
+          "representation": "plain decoded string literal",
+          "target_id": "escaped"
+        },
+        {
+          "category": "integer",
+          "matching_literal_count": 0,
+          "recovered": false,
+          "representation": "direct numeric token",
+          "target_id": "integer"
+        },
+        {
+          "category": "float",
+          "matching_literal_count": 0,
+          "recovered": false,
+          "representation": "direct numeric token",
+          "target_id": "decimal"
+        },
+        {
+          "category": "exponent",
+          "matching_literal_count": 0,
+          "recovered": false,
+          "representation": "direct numeric token",
+          "target_id": "exponent"
+        },
+        {
+          "category": "large-integer",
+          "matching_literal_count": 0,
+          "recovered": false,
+          "representation": "direct numeric token",
+          "target_id": "large-integer"
+        },
+        {
+          "category": "hexadecimal",
+          "matching_literal_count": 0,
+          "recovered": false,
+          "representation": "direct numeric token",
+          "target_id": "hexadecimal"
+        },
+        {
+          "category": "table-string",
+          "matching_literal_count": 1,
+          "recovered": true,
+          "representation": "plain decoded string literal",
+          "target_id": "table-string"
+        },
+        {
+          "category": "table-number",
+          "matching_literal_count": 0,
+          "recovered": false,
+          "representation": "direct numeric token",
+          "target_id": "table-number"
+        }
+      ],
+      "direct_vm_source_sha256": "8b121d1082f26c6849df6a5b57adb2993e580e609c2a3b3988bf3ed693ca9a81",
+      "final_scan": [
+        {
+          "category": "string",
+          "matching_literal_count": 0,
+          "recovered": false,
+          "representation": "plain decoded string literal",
+          "target_id": "alpha"
+        },
+        {
+          "category": "repeated-string",
+          "matching_literal_count": 0,
+          "recovered": false,
+          "representation": "plain decoded string literal",
+          "target_id": "alpha-repeated"
+        },
+        {
+          "category": "large-string",
+          "matching_literal_count": 0,
+          "recovered": false,
+          "representation": "plain decoded string literal",
+          "target_id": "large"
+        },
+        {
+          "category": "escaped-string",
+          "matching_literal_count": 0,
+          "recovered": false,
+          "representation": "plain decoded string literal",
+          "target_id": "escaped"
+        },
+        {
+          "category": "integer",
+          "matching_literal_count": 0,
+          "recovered": false,
+          "representation": "direct numeric token",
+          "target_id": "integer"
+        },
+        {
+          "category": "float",
+          "matching_literal_count": 0,
+          "recovered": false,
+          "representation": "direct numeric token",
+          "target_id": "decimal"
+        },
+        {
+          "category": "exponent",
+          "matching_literal_count": 0,
+          "recovered": false,
+          "representation": "direct numeric token",
+          "target_id": "exponent"
+        },
+        {
+          "category": "large-integer",
+          "matching_literal_count": 0,
+          "recovered": false,
+          "representation": "direct numeric token",
+          "target_id": "large-integer"
+        },
+        {
+          "category": "hexadecimal",
+          "matching_literal_count": 0,
+          "recovered": false,
+          "representation": "direct numeric token",
+          "target_id": "hexadecimal"
+        },
+        {
+          "category": "table-string",
+          "matching_literal_count": 0,
+          "recovered": false,
+          "representation": "plain decoded string literal",
+          "target_id": "table-string"
+        },
+        {
+          "category": "table-number",
+          "matching_literal_count": 0,
+          "recovered": false,
+          "representation": "direct numeric token",
+          "target_id": "table-number"
+        }
+      ],
+      "final_source_sha256": "905e6b94258de7d7ed9b727f1106fbfbfb328a5e5b1570e90c6dd32d77ec89ab",
+      "input_bytes": 787,
+      "output_bytes": 25367,
+      "runtime": {
+        "lua51": {
+          "passed": true,
+          "returncode": 0,
+          "stderr": "",
+          "stdout_matches": true
+        },
+        "luau": {
+          "passed": true,
+          "returncode": 0,
+          "stderr": "",
+          "stdout_matches": true
+        }
+      },
+      "scenario_id": "medium-auto",
+      "seed": 451001,
+      "vm_family": "auto",
+      "vm_profile": "family:auto/execution:inline/linear/repeat/block/stack:down/opcode:affine/operand:affine/register:affine/code:table/bootstrap:iife/decoys:4/integrity:fletcher"
+    },
+    {
+      "compile_ms": 402.865953,
+      "config": "high",
+      "direct_vm_scan": [
+        {
+          "category": "string",
+          "matching_literal_count": 1,
+          "recovered": true,
+          "representation": "plain decoded string literal",
+          "target_id": "alpha"
+        },
+        {
+          "category": "repeated-string",
+          "matching_literal_count": 1,
+          "recovered": true,
+          "representation": "plain decoded string literal",
+          "target_id": "alpha-repeated"
+        },
+        {
+          "category": "large-string",
+          "matching_literal_count": 1,
+          "recovered": true,
+          "representation": "plain decoded string literal",
+          "target_id": "large"
+        },
+        {
+          "category": "escaped-string",
+          "matching_literal_count": 1,
+          "recovered": true,
+          "representation": "plain decoded string literal",
+          "target_id": "escaped"
+        },
+        {
+          "category": "integer",
+          "matching_literal_count": 0,
+          "recovered": false,
+          "representation": "direct numeric token",
+          "target_id": "integer"
+        },
+        {
+          "category": "float",
+          "matching_literal_count": 0,
+          "recovered": false,
+          "representation": "direct numeric token",
+          "target_id": "decimal"
+        },
+        {
+          "category": "exponent",
+          "matching_literal_count": 0,
+          "recovered": false,
+          "representation": "direct numeric token",
+          "target_id": "exponent"
+        },
+        {
+          "category": "large-integer",
+          "matching_literal_count": 0,
+          "recovered": false,
+          "representation": "direct numeric token",
+          "target_id": "large-integer"
+        },
+        {
+          "category": "hexadecimal",
+          "matching_literal_count": 0,
+          "recovered": false,
+          "representation": "direct numeric token",
+          "target_id": "hexadecimal"
+        },
+        {
+          "category": "table-string",
+          "matching_literal_count": 1,
+          "recovered": true,
+          "representation": "plain decoded string literal",
+          "target_id": "table-string"
+        },
+        {
+          "category": "table-number",
+          "matching_literal_count": 0,
+          "recovered": false,
+          "representation": "direct numeric token",
+          "target_id": "table-number"
+        }
+      ],
+      "direct_vm_source_sha256": "0980c156bb04d825cf59dad744b9a8cd06e97d5fc67291cc25155baa732b93d0",
+      "final_scan": [
+        {
+          "category": "string",
+          "matching_literal_count": 0,
+          "recovered": false,
+          "representation": "plain decoded string literal",
+          "target_id": "alpha"
+        },
+        {
+          "category": "repeated-string",
+          "matching_literal_count": 0,
+          "recovered": false,
+          "representation": "plain decoded string literal",
+          "target_id": "alpha-repeated"
+        },
+        {
+          "category": "large-string",
+          "matching_literal_count": 0,
+          "recovered": false,
+          "representation": "plain decoded string literal",
+          "target_id": "large"
+        },
+        {
+          "category": "escaped-string",
+          "matching_literal_count": 0,
+          "recovered": false,
+          "representation": "plain decoded string literal",
+          "target_id": "escaped"
+        },
+        {
+          "category": "integer",
+          "matching_literal_count": 0,
+          "recovered": false,
+          "representation": "direct numeric token",
+          "target_id": "integer"
+        },
+        {
+          "category": "float",
+          "matching_literal_count": 0,
+          "recovered": false,
+          "representation": "direct numeric token",
+          "target_id": "decimal"
+        },
+        {
+          "category": "exponent",
+          "matching_literal_count": 0,
+          "recovered": false,
+          "representation": "direct numeric token",
+          "target_id": "exponent"
+        },
+        {
+          "category": "large-integer",
+          "matching_literal_count": 0,
+          "recovered": false,
+          "representation": "direct numeric token",
+          "target_id": "large-integer"
+        },
+        {
+          "category": "hexadecimal",
+          "matching_literal_count": 0,
+          "recovered": false,
+          "representation": "direct numeric token",
+          "target_id": "hexadecimal"
+        },
+        {
+          "category": "table-string",
+          "matching_literal_count": 0,
+          "recovered": false,
+          "representation": "plain decoded string literal",
+          "target_id": "table-string"
+        },
+        {
+          "category": "table-number",
+          "matching_literal_count": 0,
+          "recovered": false,
+          "representation": "direct numeric token",
+          "target_id": "table-number"
+        }
+      ],
+      "final_source_sha256": "98470c0c864750db4fd9274a758462bd02a994d746b47a485940a1fb3d02e579",
+      "input_bytes": 787,
+      "output_bytes": 29584,
+      "runtime": {
+        "lua51": {
+          "passed": true,
+          "returncode": 0,
+          "stderr": "",
+          "stdout_matches": true
+        },
+        "luau": {
+          "passed": true,
+          "returncode": 0,
+          "stderr": "",
+          "stdout_matches": true
+        }
+      },
+      "scenario_id": "high-inline",
+      "seed": 432005,
+      "vm_family": "auto",
+      "vm_profile": "family:auto/execution:inline/bucket/while/iife/stack:up/opcode:affine/operand:affine/register:raw/code:table/bootstrap:closure/decoys:6/integrity:fletcher"
+    },
+    {
+      "compile_ms": 402.600378,
+      "config": "high",
+      "direct_vm_scan": [
+        {
+          "category": "string",
+          "matching_literal_count": 1,
+          "recovered": true,
+          "representation": "plain decoded string literal",
+          "target_id": "alpha"
+        },
+        {
+          "category": "repeated-string",
+          "matching_literal_count": 1,
+          "recovered": true,
+          "representation": "plain decoded string literal",
+          "target_id": "alpha-repeated"
+        },
+        {
+          "category": "large-string",
+          "matching_literal_count": 1,
+          "recovered": true,
+          "representation": "plain decoded string literal",
+          "target_id": "large"
+        },
+        {
+          "category": "escaped-string",
+          "matching_literal_count": 1,
+          "recovered": true,
+          "representation": "plain decoded string literal",
+          "target_id": "escaped"
+        },
+        {
+          "category": "integer",
+          "matching_literal_count": 0,
+          "recovered": false,
+          "representation": "direct numeric token",
+          "target_id": "integer"
+        },
+        {
+          "category": "float",
+          "matching_literal_count": 0,
+          "recovered": false,
+          "representation": "direct numeric token",
+          "target_id": "decimal"
+        },
+        {
+          "category": "exponent",
+          "matching_literal_count": 0,
+          "recovered": false,
+          "representation": "direct numeric token",
+          "target_id": "exponent"
+        },
+        {
+          "category": "large-integer",
+          "matching_literal_count": 0,
+          "recovered": false,
+          "representation": "direct numeric token",
+          "target_id": "large-integer"
+        },
+        {
+          "category": "hexadecimal",
+          "matching_literal_count": 0,
+          "recovered": false,
+          "representation": "direct numeric token",
+          "target_id": "hexadecimal"
+        },
+        {
+          "category": "table-string",
+          "matching_literal_count": 1,
+          "recovered": true,
+          "representation": "plain decoded string literal",
+          "target_id": "table-string"
+        },
+        {
+          "category": "table-number",
+          "matching_literal_count": 0,
+          "recovered": false,
+          "representation": "direct numeric token",
+          "target_id": "table-number"
+        }
+      ],
+      "direct_vm_source_sha256": "3a2ef0adcc9538de8644a4e0e653f025fc4f013012f0e23b4740ee97a15933c2",
+      "final_scan": [
+        {
+          "category": "string",
+          "matching_literal_count": 0,
+          "recovered": false,
+          "representation": "plain decoded string literal",
+          "target_id": "alpha"
+        },
+        {
+          "category": "repeated-string",
+          "matching_literal_count": 0,
+          "recovered": false,
+          "representation": "plain decoded string literal",
+          "target_id": "alpha-repeated"
+        },
+        {
+          "category": "large-string",
+          "matching_literal_count": 0,
+          "recovered": false,
+          "representation": "plain decoded string literal",
+          "target_id": "large"
+        },
+        {
+          "category": "escaped-string",
+          "matching_literal_count": 0,
+          "recovered": false,
+          "representation": "plain decoded string literal",
+          "target_id": "escaped"
+        },
+        {
+          "category": "integer",
+          "matching_literal_count": 0,
+          "recovered": false,
+          "representation": "direct numeric token",
+          "target_id": "integer"
+        },
+        {
+          "category": "float",
+          "matching_literal_count": 0,
+          "recovered": false,
+          "representation": "direct numeric token",
+          "target_id": "decimal"
+        },
+        {
+          "category": "exponent",
+          "matching_literal_count": 0,
+          "recovered": false,
+          "representation": "direct numeric token",
+          "target_id": "exponent"
+        },
+        {
+          "category": "large-integer",
+          "matching_literal_count": 0,
+          "recovered": false,
+          "representation": "direct numeric token",
+          "target_id": "large-integer"
+        },
+        {
+          "category": "hexadecimal",
+          "matching_literal_count": 0,
+          "recovered": false,
+          "representation": "direct numeric token",
+          "target_id": "hexadecimal"
+        },
+        {
+          "category": "table-string",
+          "matching_literal_count": 0,
+          "recovered": false,
+          "representation": "plain decoded string literal",
+          "target_id": "table-string"
+        },
+        {
+          "category": "table-number",
+          "matching_literal_count": 0,
+          "recovered": false,
+          "representation": "direct numeric token",
+          "target_id": "table-number"
+        }
+      ],
+      "final_source_sha256": "de3ab2a22a9b2ec8aacb43de10d22033f0f3ad06d38315c599466bd8d8d188ec",
+      "input_bytes": 787,
+      "output_bytes": 33091,
+      "runtime": {
+        "lua51": {
+          "passed": true,
+          "returncode": 0,
+          "stderr": "",
+          "stdout_matches": true
+        },
+        "luau": {
+          "passed": true,
+          "returncode": 0,
+          "stderr": "",
+          "stdout_matches": true
+        }
+      },
+      "scenario_id": "high-staged",
+      "seed": 432005,
+      "vm_family": "staged",
+      "vm_profile": "family:staged/execution:staged/bucket/while/iife/stack:up/opcode:affine/operand:affine/register:raw/code:table/bootstrap:closure/decoys:6/integrity:fletcher"
+    },
+    {
+      "compile_ms": 423.550645,
+      "config": "very-high",
+      "direct_vm_scan": [
+        {
+          "category": "string",
+          "matching_literal_count": 1,
+          "recovered": true,
+          "representation": "plain decoded string literal",
+          "target_id": "alpha"
+        },
+        {
+          "category": "repeated-string",
+          "matching_literal_count": 1,
+          "recovered": true,
+          "representation": "plain decoded string literal",
+          "target_id": "alpha-repeated"
+        },
+        {
+          "category": "large-string",
+          "matching_literal_count": 1,
+          "recovered": true,
+          "representation": "plain decoded string literal",
+          "target_id": "large"
+        },
+        {
+          "category": "escaped-string",
+          "matching_literal_count": 1,
+          "recovered": true,
+          "representation": "plain decoded string literal",
+          "target_id": "escaped"
+        },
+        {
+          "category": "integer",
+          "matching_literal_count": 0,
+          "recovered": false,
+          "representation": "direct numeric token",
+          "target_id": "integer"
+        },
+        {
+          "category": "float",
+          "matching_literal_count": 0,
+          "recovered": false,
+          "representation": "direct numeric token",
+          "target_id": "decimal"
+        },
+        {
+          "category": "exponent",
+          "matching_literal_count": 0,
+          "recovered": false,
+          "representation": "direct numeric token",
+          "target_id": "exponent"
+        },
+        {
+          "category": "large-integer",
+          "matching_literal_count": 0,
+          "recovered": false,
+          "representation": "direct numeric token",
+          "target_id": "large-integer"
+        },
+        {
+          "category": "hexadecimal",
+          "matching_literal_count": 0,
+          "recovered": false,
+          "representation": "direct numeric token",
+          "target_id": "hexadecimal"
+        },
+        {
+          "category": "table-string",
+          "matching_literal_count": 1,
+          "recovered": true,
+          "representation": "plain decoded string literal",
+          "target_id": "table-string"
+        },
+        {
+          "category": "table-number",
+          "matching_literal_count": 0,
+          "recovered": false,
+          "representation": "direct numeric token",
+          "target_id": "table-number"
+        }
+      ],
+      "direct_vm_source_sha256": "04f9d9558d0b0cef1c7715f0f89fe21e154f3c32adf84b061a174817d4821ea1",
+      "final_scan": [
+        {
+          "category": "string",
+          "matching_literal_count": 0,
+          "recovered": false,
+          "representation": "plain decoded string literal",
+          "target_id": "alpha"
+        },
+        {
+          "category": "repeated-string",
+          "matching_literal_count": 0,
+          "recovered": false,
+          "representation": "plain decoded string literal",
+          "target_id": "alpha-repeated"
+        },
+        {
+          "category": "large-string",
+          "matching_literal_count": 0,
+          "recovered": false,
+          "representation": "plain decoded string literal",
+          "target_id": "large"
+        },
+        {
+          "category": "escaped-string",
+          "matching_literal_count": 0,
+          "recovered": false,
+          "representation": "plain decoded string literal",
+          "target_id": "escaped"
+        },
+        {
+          "category": "integer",
+          "matching_literal_count": 0,
+          "recovered": false,
+          "representation": "direct numeric token",
+          "target_id": "integer"
+        },
+        {
+          "category": "float",
+          "matching_literal_count": 0,
+          "recovered": false,
+          "representation": "direct numeric token",
+          "target_id": "decimal"
+        },
+        {
+          "category": "exponent",
+          "matching_literal_count": 0,
+          "recovered": false,
+          "representation": "direct numeric token",
+          "target_id": "exponent"
+        },
+        {
+          "category": "large-integer",
+          "matching_literal_count": 0,
+          "recovered": false,
+          "representation": "direct numeric token",
+          "target_id": "large-integer"
+        },
+        {
+          "category": "hexadecimal",
+          "matching_literal_count": 0,
+          "recovered": false,
+          "representation": "direct numeric token",
+          "target_id": "hexadecimal"
+        },
+        {
+          "category": "table-string",
+          "matching_literal_count": 0,
+          "recovered": false,
+          "representation": "plain decoded string literal",
+          "target_id": "table-string"
+        },
+        {
+          "category": "table-number",
+          "matching_literal_count": 0,
+          "recovered": false,
+          "representation": "direct numeric token",
+          "target_id": "table-number"
+        }
+      ],
+      "final_source_sha256": "ef334536d5ab3ffe4dce012f1e55b6cf59f69036fc4a4504aabd795d40a53eca",
+      "input_bytes": 787,
+      "output_bytes": 37800,
+      "runtime": {
+        "lua51": {
+          "passed": true,
+          "returncode": 0,
+          "stderr": "",
+          "stdout_matches": true
+        },
+        "luau": {
+          "passed": true,
+          "returncode": 0,
+          "stderr": "",
+          "stdout_matches": true
+        }
+      },
+      "scenario_id": "very-high-auto",
+      "seed": 451004,
+      "vm_family": "auto",
+      "vm_profile": "family:auto/execution:staged/bucket/repeat/block/stack:down/opcode:affine/operand:affine/register:affine/code:table/bootstrap:closure/decoys:8/integrity:rolling"
+    }
+  ],
+  "schema_version": 1,
+  "suite": "constants",
+  "summary": {
+    "by_category": {
+      "escaped-string": {
+        "rate": 0.0,
+        "recovered": 0,
+        "targets": 4
+      },
+      "exponent": {
+        "rate": 0.0,
+        "recovered": 0,
+        "targets": 4
+      },
+      "float": {
+        "rate": 0.0,
+        "recovered": 0,
+        "targets": 4
+      },
+      "hexadecimal": {
+        "rate": 0.0,
+        "recovered": 0,
+        "targets": 4
+      },
+      "integer": {
+        "rate": 0.0,
+        "recovered": 0,
+        "targets": 4
+      },
+      "large-integer": {
+        "rate": 0.0,
+        "recovered": 0,
+        "targets": 4
+      },
+      "large-string": {
+        "rate": 0.0,
+        "recovered": 0,
+        "targets": 4
+      },
+      "repeated-string": {
+        "rate": 0.0,
+        "recovered": 0,
+        "targets": 4
+      },
+      "string": {
+        "rate": 0.0,
+        "recovered": 0,
+        "targets": 4
+      },
+      "table-number": {
+        "rate": 0.0,
+        "recovered": 0,
+        "targets": 4
+      },
+      "table-string": {
+        "rate": 0.0,
+        "recovered": 0,
+        "targets": 4
+      }
+    },
+    "direct_vm_recovery_rate": 0.45454545454545453,
+    "final_straightforward_recovery_rate": 0.0,
+    "finding": "Straightforward final literals/tokens expose none of the fixed string or finite numeric targets.",
+    "runtime_failures": [],
+    "scenario_count": 4,
+    "status": "pass",
+    "target_count": 11
+  },
+  "target": {
+    "engine_fingerprint_sha256": "136152a9de54f7441a2f52636645108b58417df937445674d21b1d0051d67dba",
+    "source_sha256": "9b473268991d34b87fdbe26b6ea438e0573a104e94bfd3c54417df3d5ec25e81",
+    "targets": [
+      {
+        "category": "string",
+        "runtime_value": "constant-alpha",
+        "source_literal": "\"constant-alpha\"",
+        "target_id": "alpha"
+      },
+      {
+        "category": "repeated-string",
+        "runtime_value": "constant-alpha",
+        "source_literal": "\"constant-alpha\"",
+        "target_id": "alpha-repeated"
+      },
+      {
+        "category": "large-string",
+        "runtime_value": "LARGE-abcdefghijklmnopqrstuvwxyz0123456789abcdefghijklmnopqrstuvwxyz0123456789abcdefghijklmnopqrstuvwxyz0123456789abcdefghijklmnopqrstuvwxyz0123456789",
+        "source_literal": "\"LARGE-abcdefghijklmnopqrstuvwxyz0123456789abcdefghijklmnopqrstuvwxyz0123456789abcdefghijklmnopqrstuvwxyz0123456789abcdefghijklmnopqrstuvwxyz0123456789\"",
+        "target_id": "large"
+      },
+      {
+        "category": "escaped-string",
+        "runtime_value": "line\nquote\"slash\\",
+        "source_literal": "\"line\\nquote\\\"slash\\\\\"",
+        "target_id": "escaped"
+      },
+      {
+        "category": "integer",
+        "runtime_value": 314159.0,
+        "source_literal": "314159",
+        "target_id": "integer"
+      },
+      {
+        "category": "float",
+        "runtime_value": 12345.6789012345,
+        "source_literal": "12345.6789012345",
+        "target_id": "decimal"
+      },
+      {
+        "category": "exponent",
+        "runtime_value": 6.02214076e+23,
+        "source_literal": "6.02214076e23",
+        "target_id": "exponent"
+      },
+      {
+        "category": "large-integer",
+        "runtime_value": 9007199254740991.0,
+        "source_literal": "9007199254740991",
+        "target_id": "large-integer"
+      },
+      {
+        "category": "hexadecimal",
+        "runtime_value": 12648430.0,
+        "source_literal": "0xC0FFEE",
+        "target_id": "hexadecimal"
+      },
+      {
+        "category": "table-string",
+        "runtime_value": "constant-table",
+        "source_literal": "\"constant-table\"",
+        "target_id": "table-string"
+      },
+      {
+        "category": "table-number",
+        "runtime_value": 271828.0,
+        "source_literal": "271828",
+        "target_id": "table-number"
+      }
+    ]
+  }
+}

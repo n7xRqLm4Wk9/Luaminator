@@ -1,0 +1,397 @@
+{
+  "audit_sha256": "030071404e2fcfc84b49288c14e99331bf32157d14c1e67282f9372546fbf06d",
+  "changes": [
+    {
+      "after": "one _atomic_write_json helper used by all stores",
+      "before": "four duplicated parent/tmp/dump/replace implementations",
+      "behavior_evidence": "persistent config/family/cooldown/blacklist/usage tests",
+      "change": "atomic JSON persistence helper"
+    },
+    {
+      "after": "native flow, scope analysis, and VM lowering share vm_common helpers",
+      "before": "three identical _walk generators and two identical parameter-node extractors",
+      "behavior_evidence": "scope, native-flow, construct, Lua/Luau differential, and metamorphic tests",
+      "change": "shared CST traversal and parameter extraction"
+    },
+    {
+      "after": "behavior suites remain for lowering, integrity, runtime, pipeline, differential, and tamper contracts",
+      "before": "two tests asserted source line count, private names, hasattr, and file separation",
+      "behavior_evidence": "full unit/metamorphic/differential matrices",
+      "change": "remove implementation-only module-layout tests"
+    },
+    {
+      "after": "explicit packed family only",
+      "before": "random high/very-high and staged packing",
+      "behavior_evidence": "+7.12% size, +54.63%/+26.22% first-use, zero structural benefit",
+      "change": "packing default removal"
+    }
+  ],
+  "configuration_usage": {
+    "obfuscation_config": {
+      "anti_tamper_mode": 5,
+      "auto_virtualize_max_overhead": 2,
+      "auto_virtualize_min_nodes": 2,
+      "description": 5,
+      "integer_mask_probability": 2,
+      "junk_probability": 3,
+      "mask_vm_constants": 1,
+      "max_string_fragments": 1,
+      "minify": 3,
+      "minimum_string_bytes": 1,
+      "name": 33,
+      "native_flatten_probability": 3,
+      "native_opaque_probability": 3,
+      "rename_locals": 1,
+      "strip_comments": 3,
+      "superinstruction_level": 3,
+      "virtualize_strings": 1,
+      "vm_polymorphism_level": 11
+    },
+    "unused_obfuscation_fields": [],
+    "unused_profile_fields": [],
+    "vm_profile": {
+      "bootstrap_canaries": 3,
+      "bootstrap_modulus": 6,
+      "bootstrap_multiplier": 2,
+      "bootstrap_offset": 3,
+      "bootstrap_seed": 2,
+      "bootstrap_shape": 4,
+      "decoy_opcode_count": 2,
+      "dispatcher": 7,
+      "error_tokens": 3,
+      "execution_style": 6,
+      "family": 5,
+      "handle_maximum": 1,
+      "handle_minimum": 1,
+      "integrity_family": 6,
+      "integrity_increment": 4,
+      "integrity_modulus": 2,
+      "integrity_multiplier": 3,
+      "integrity_sample_period": 1,
+      "integrity_sample_slot": 1,
+      "integrity_weights": 3,
+      "loop_style": 4,
+      "name_style": 1,
+      "number_style": 1,
+      "numeric_constant_strings": 1,
+      "opcode_encoding": 10,
+      "operand_encoding": 8,
+      "packed_bytecode": 11,
+      "prelude": 2,
+      "record_order": 2,
+      "register_encoding": 3,
+      "stack_direction": 14,
+      "stack_origin": 1
+    }
+  },
+  "decisions": {
+    "explicit_only": [
+      "packed bytecode"
+    ],
+    "remove_now": [
+      "duplicated atomic JSON write implementations",
+      "duplicated CST traversal and parameter extraction helpers",
+      "tests that asserted internal file/line/private-symbol layout"
+    ],
+    "retain_but_do_not_expand_without_new_evidence": [
+      "identifier styles",
+      "affine opcode/operand/register encodings",
+      "record permutation and bootstrap shape variants",
+      "rolling/Fletcher integrity formula variants",
+      "decoy handlers"
+    ],
+    "retain_with_evidence": [
+      "semantic validation and conservative VM lowering",
+      "inline plus staged runtime organizations",
+      "integrity checks and semantic invariants",
+      "literal protection and bounded native flow",
+      "resource isolation and DM-only service policy"
+    ]
+  },
+  "duplicate_function_bodies": [],
+  "engine_fingerprint_sha256": "136152a9de54f7441a2f52636645108b58417df937445674d21b1d0051d67dba",
+  "harness": {
+    "code_lines": 7041,
+    "files": 34,
+    "functions": 192,
+    "lines": 7648
+  },
+  "implementation_test_patterns": [],
+  "instruction_reachability": {
+    "not_found_in_emitter_scan": [
+      "CALL",
+      "CALL_EXPANDED",
+      "CALL_EXPANDED_PACK",
+      "CALL_PACK",
+      "CALL_VARARG",
+      "CALL_VARARG_PACK",
+      "CONCAT",
+      "DIV",
+      "DUP",
+      "EQ",
+      "FALSE",
+      "JTRUE_KEEP",
+      "LEN",
+      "LT",
+      "MOD",
+      "MUL",
+      "NE",
+      "NEG",
+      "NOT",
+      "POW",
+      "SUB",
+      "TAIL_CALL",
+      "TAIL_CALL_EXPANDED",
+      "TAIL_CALL_VARARG",
+      "TRUE"
+    ],
+    "note": "Dynamic binary-opcode emission is supplemented by shared schema/construct/runtime tests.",
+    "schema_instructions": 59,
+    "statically_emitted": 34,
+    "unknown_emitted_names": []
+  },
+  "production": {
+    "branches": 773,
+    "classes": 55,
+    "code_lines": 6132,
+    "files": 33,
+    "functions": 252,
+    "largest_modules": [
+      {
+        "branches": 32,
+        "classes": 0,
+        "code_lines": 805,
+        "functions": 5,
+        "lines": 827,
+        "path": "lurith/vm_runtime.py"
+      },
+      {
+        "branches": 86,
+        "classes": 2,
+        "code_lines": 726,
+        "functions": 38,
+        "lines": 823,
+        "path": "bot.py"
+      },
+      {
+        "branches": 134,
+        "classes": 1,
+        "code_lines": 672,
+        "functions": 27,
+        "lines": 719,
+        "path": "lurith/vm_lowering.py"
+      },
+      {
+        "branches": 59,
+        "classes": 2,
+        "code_lines": 534,
+        "functions": 11,
+        "lines": 579,
+        "path": "lurith/obfuscator.py"
+      },
+      {
+        "branches": 52,
+        "classes": 2,
+        "code_lines": 314,
+        "functions": 5,
+        "lines": 352,
+        "path": "lurith/lexer.py"
+      },
+      {
+        "branches": 29,
+        "classes": 5,
+        "code_lines": 262,
+        "functions": 30,
+        "lines": 307,
+        "path": "lurith/store.py"
+      },
+      {
+        "branches": 45,
+        "classes": 3,
+        "code_lines": 225,
+        "functions": 12,
+        "lines": 261,
+        "path": "lurith/macros.py"
+      },
+      {
+        "branches": 25,
+        "classes": 2,
+        "code_lines": 222,
+        "functions": 14,
+        "lines": 257,
+        "path": "lurith/vm_profile.py"
+      },
+      {
+        "branches": 47,
+        "classes": 2,
+        "code_lines": 214,
+        "functions": 10,
+        "lines": 253,
+        "path": "lurith/scope.py"
+      },
+      {
+        "branches": 27,
+        "classes": 0,
+        "code_lines": 240,
+        "functions": 1,
+        "lines": 252,
+        "path": "lurith/function_vm.py"
+      }
+    ],
+    "lines": 6863
+  },
+  "release": "4.2.3",
+  "schema_version": 1,
+  "subsystems": [
+    {
+      "attacks_or_failures": "Invalid input, missing/corrupted grammars, silent fallback.",
+      "cost": "Two baked binaries and startup fixtures.",
+      "decision": "retain",
+      "files": [
+        "lurith/syntax.py",
+        "scripts/bake_tree_sitter.py"
+      ],
+      "limitation": "Parser correctness does not prove transformation semantics.",
+      "measured_benefit": "Both grammars are hash-checked; all correctness tooling depends on blocking parse.",
+      "protects": "Syntax correctness and deterministic parser availability.",
+      "subsystem": "offline parser gate"
+    },
+    {
+      "attacks_or_failures": "Silent unsupported macro behavior and invalid family combinations.",
+      "cost": "One parser-backed expansion pass and persistent Discord selection.",
+      "decision": "retain",
+      "files": [
+        "lurith/macros.py",
+        "lurith/vm_family.py"
+      ],
+      "limitation": "Compatibility subset is intentionally not full Luraph behavior.",
+      "measured_benefit": "750/750 metamorphic checks include macros and all 15 profiles.",
+      "protects": "Explicit safe source policy and predictable existing VM structures.",
+      "subsystem": "macro and VM-family policy"
+    },
+    {
+      "attacks_or_failures": "Straightforward source reading and stable native statement layout.",
+      "cost": "Output expansion and source-level runtime decoder.",
+      "decision": "retain",
+      "files": [
+        "lurith/scope.py",
+        "lurith/vm.py",
+        "lurith/native_flow.py"
+      ],
+      "limitation": "The output audit still finds 50.5% mean final token similarity.",
+      "measured_benefit": "Final fixed constants recover at 0% by straightforward scan; final parser recovery 13%.",
+      "protects": "Name/literal concealment and bounded native-flow variation.",
+      "subsystem": "scope/literal/native transforms"
+    },
+    {
+      "attacks_or_failures": "Unsupported constructs, malformed operands, invalid stack/control flow.",
+      "cost": "Largest compiler subsystem and conservative feature limits.",
+      "decision": "retain",
+      "files": [
+        "lurith/vm_lowering.py",
+        "lurith/ir.py",
+        "lurith/vm_schema.py",
+        "lurith/vm_validate.py"
+      ],
+      "limitation": "Capturing closures, coroutine VM yielding, and unrestricted result lists remain unsupported.",
+      "measured_benefit": "187+ unit tests, 750 metamorphic checks, 55/55 differential, 400/400 fuzz.",
+      "protects": "Semantic correctness and explicit VM instruction contracts.",
+      "subsystem": "IR lowering/schema/validation"
+    },
+    {
+      "attacks_or_failures": "Cheap inline semantic handler labeling and one canonical runtime organization.",
+      "cost": "Largest emission module; staged adds grouped ALU and state checks.",
+      "decision": "retain",
+      "files": [
+        "lurith/vm_runtime.py",
+        "lurith/vm_profile.py"
+      ],
+      "limitation": "Staged still normalizes to one staged form and remains interprocedurally recoverable.",
+      "measured_benefit": "Staged used-opcode recovery 64.7% versus 94.1%; matched cost <=12.23%.",
+      "protects": "Two materially different interpreter organizations.",
+      "subsystem": "inline/staged runtime"
+    },
+    {
+      "attacks_or_failures": "Record/code/constant tampering, missing handles, frame/stack corruption.",
+      "cost": "Runtime checks, record metadata, output size, once/sampled windows.",
+      "decision": "retain",
+      "files": [
+        "lurith/vm_integrity.py",
+        "lurith/vm_bootstrap.py",
+        "lurith/vm_runtime.py"
+      ],
+      "limitation": "Six post-verification windows remain; verifier can be patched with shipped code.",
+      "measured_benefit": "The integrity benchmark reduced enabled weak cells 26->6; the tamper benchmark attributes each detector.",
+      "protects": "Program identity/data checks and selected execution-state consistency.",
+      "subsystem": "integrity and semantic invariants"
+    },
+    {
+      "attacks_or_failures": "One fixed record, opcode, register, stack, bootstrap, and naming layout.",
+      "cost": "Profile fields, mirrored emission paths, diversity tests.",
+      "decision": "retain but freeze expansion",
+      "files": [
+        "lurith/vm_profile.py",
+        "lurith/vm_bootstrap.py"
+      ],
+      "limitation": "Structural and audit evidence does not justify adding more cosmetic variants.",
+      "measured_benefit": "Raw high outputs vary, but the structural analyzer normalizes names/layout/affine encodings cheaply.",
+      "protects": "Raw representation variance against basic pattern matching.",
+      "subsystem": "polymorphic encodings/layouts"
+    },
+    {
+      "attacks_or_failures": "Obvious numeric table representation.",
+      "cost": "Decoder, cache branch, tests, explicit family surface.",
+      "decision": "explicit-only; removed from auto/staged",
+      "files": [
+        "lurith/vm_packing.py",
+        "lurith/vm_runtime.py"
+      ],
+      "limitation": "Explicit packed output remains larger/slower than matched table code.",
+      "measured_benefit": "The packing benchmark found no structural benefit and unfavorable size/first-use cost.",
+      "protects": "Optional explicit code representation and one-time decode cache.",
+      "subsystem": "packing"
+    },
+    {
+      "attacks_or_failures": "Unbounded performance overhead from automatic virtualization.",
+      "cost": "Heuristic scores are not runtime profiling.",
+      "decision": "retain",
+      "files": [
+        "lurith/candidate_analysis.py"
+      ],
+      "limitation": "Cost estimates remain approximate and profile-dependent.",
+      "measured_benefit": "Hot annotation and config thresholds retained across all correctness matrices.",
+      "protects": "Avoid VM placement in low-value or expensive functions.",
+      "subsystem": "candidate cost model"
+    },
+    {
+      "attacks_or_failures": "Guild leakage, SSRF, hangs, memory/CPU abuse, persistent access abuse.",
+      "cost": "Multiprocessing and deployment configuration.",
+      "decision": "retain",
+      "files": [
+        "lurith/isolation.py",
+        "bot.py",
+        "lurith/safe_fetch.py"
+      ],
+      "limitation": "OS resource enforcement varies by host; parent timeout remains fallback.",
+      "measured_benefit": "DM, isolation, URL, owner/store, and limit tests pass.",
+      "protects": "Service availability, DM-only privacy, URL/process/resource boundaries.",
+      "subsystem": "resource isolation and bot policy"
+    },
+    {
+      "attacks_or_failures": "Looks-stronger changes, hidden aggregate regressions, crash-as-detection claims.",
+      "cost": "Substantial non-production code and stored evidence.",
+      "decision": "retain; exclude generated runs from deploy",
+      "files": [
+        "benchmarks/",
+        "benchmark_suite.py",
+        "tamper_benchmark.py",
+        "structural_analyzer.py"
+      ],
+      "limitation": "Harness assumptions must evolve as interpreter structures change.",
+      "measured_benefit": "The benchmark suite produces machine/human reports and immutable locks.",
+      "protects": "Evidence and regression visibility rather than runtime protection.",
+      "subsystem": "measurement harnesses"
+    }
+  ],
+  "suite": "complexity"
+}

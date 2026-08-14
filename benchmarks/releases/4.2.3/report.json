@@ -1,0 +1,402 @@
+{
+  "baseline_release": "4.2.2",
+  "candidate_engine_fingerprint": "136152a9de54f7441a2f52636645108b58417df937445674d21b1d0051d67dba",
+  "evidence_directory": "benchmarks/releases/4.2.3",
+  "failed_gates": 0,
+  "gates": [
+    {
+      "baseline": "4.2.2",
+      "candidate": "4.2.3",
+      "delta": null,
+      "evidence": "benchmark.json",
+      "gate_id": "version.release",
+      "metric": "candidate public version",
+      "passed": true,
+      "subsystem": "release identity",
+      "threshold": "exactly 4.2.3"
+    },
+    {
+      "baseline": null,
+      "candidate": {
+        "audit": "4.2.3",
+        "benchmark": "4.2.3",
+        "complexity": "4.2.3",
+        "constants": "4.2.3",
+        "metamorphic": "4.2.3",
+        "packing": "4.2.3",
+        "structure": "4.2.3",
+        "tamper": "4.2.3"
+      },
+      "delta": null,
+      "evidence": "benchmark.json..complexity.json",
+      "gate_id": "version.evidence",
+      "metric": "all candidate evidence versions",
+      "passed": true,
+      "subsystem": "release identity",
+      "threshold": "all exactly 4.2.3"
+    },
+    {
+      "baseline": 160,
+      "candidate": 160,
+      "delta": 0,
+      "evidence": "benchmark.json",
+      "gate_id": "correctness.benchmark",
+      "metric": "Benchmark suite exact observable correctness",
+      "passed": true,
+      "subsystem": "correctness/compatibility",
+      "threshold": "160/160 and zero status regressions"
+    },
+    {
+      "baseline": 160,
+      "candidate": 160,
+      "delta": 0,
+      "evidence": "benchmark.json",
+      "gate_id": "compatibility.runtimes",
+      "metric": "Lua 5.1 + Luau compatibility",
+      "passed": true,
+      "subsystem": "correctness/compatibility",
+      "threshold": "all available cells pass"
+    },
+    {
+      "baseline": 0.0,
+      "candidate": -0.010781671159029648,
+      "delta": -0.010781671159029648,
+      "evidence": "benchmark.json",
+      "gate_id": "size.max-cell",
+      "metric": "maximum per-cell output increase",
+      "passed": true,
+      "subsystem": "output size",
+      "threshold": "<= 15%"
+    },
+    {
+      "baseline": 0.0,
+      "candidate": 9.266449778898656,
+      "delta": 9.266449778898656,
+      "evidence": "benchmark.json",
+      "gate_id": "performance.runtime",
+      "metric": "maximum sustained workload runtime increase",
+      "passed": true,
+      "subsystem": "execution performance",
+      "threshold": "<= 20%"
+    },
+    {
+      "baseline": 0.0,
+      "candidate": 1.7470300489168311,
+      "delta": 1.7470300489168311,
+      "evidence": "benchmark.json",
+      "gate_id": "performance.memory",
+      "metric": "maximum sampled sustained-workload RSS increase",
+      "passed": true,
+      "subsystem": "memory",
+      "threshold": "<= 15% where measurable"
+    },
+    {
+      "baseline": 0.0,
+      "candidate": -0.011461974898274718,
+      "delta": -0.011461974898274718,
+      "evidence": "benchmark.json",
+      "gate_id": "size.workload",
+      "metric": "maximum sustained-workload output increase",
+      "passed": true,
+      "subsystem": "output size",
+      "threshold": "<= 10%"
+    },
+    {
+      "baseline": 0.0,
+      "candidate": [
+        {
+          "absolute_ms": -0.738119,
+          "dialect": "lua51",
+          "percent": -30.80126289855749
+        },
+        {
+          "absolute_ms": -0.05037400000000014,
+          "dialect": "luau",
+          "percent": -2.189274406819808
+        }
+      ],
+      "delta": null,
+      "evidence": "benchmark.json",
+      "gate_id": "performance.startup",
+      "metric": "no-op runtime startup delta",
+      "passed": true,
+      "subsystem": "startup",
+      "threshold": "each runtime <= 25% or <= 1.0 ms absolute (process-noise floor)"
+    },
+    {
+      "baseline": 0.7319587628865979,
+      "candidate": 0.7319587628865979,
+      "delta": 0.0,
+      "evidence": "tamper.json",
+      "gate_id": "tamper.detection",
+      "metric": "harmful explicit detection rate",
+      "passed": true,
+      "subsystem": "tamper resistance",
+      "threshold": ">= 4.2.2 baseline"
+    },
+    {
+      "baseline": 0,
+      "candidate": 0,
+      "delta": 0,
+      "evidence": "tamper.json",
+      "gate_id": "tamper.false-positive",
+      "metric": "benign false positives",
+      "passed": true,
+      "subsystem": "tamper resistance",
+      "threshold": "0"
+    },
+    {
+      "baseline": 0.9128151260504201,
+      "candidate": 0.9128151260504201,
+      "delta": 0.0,
+      "evidence": "structure.json",
+      "gate_id": "structural.used-opcodes",
+      "metric": "used_opcode_meanings",
+      "passed": true,
+      "subsystem": "structural recovery",
+      "threshold": "candidate recovery <= 4.2.2"
+    },
+    {
+      "baseline": 0.6552380952380953,
+      "candidate": 0.5552865213882163,
+      "delta": -9.995157384987897,
+      "evidence": "structure.json",
+      "gate_id": "structural.all-handlers",
+      "metric": "all_handler_meanings",
+      "passed": true,
+      "subsystem": "structural recovery",
+      "threshold": "candidate recovery <= 4.2.2"
+    },
+    {
+      "baseline": 1.0,
+      "candidate": 1.0,
+      "delta": 0.0,
+      "evidence": "structure.json",
+      "gate_id": "structural.instruction_boundaries_exact",
+      "metric": "instruction_boundaries_exact",
+      "passed": true,
+      "subsystem": "structural recovery",
+      "threshold": "measurement remains complete (1.0)"
+    },
+    {
+      "baseline": 1.0,
+      "candidate": 1.0,
+      "delta": 0.0,
+      "evidence": "structure.json",
+      "gate_id": "structural.basic_blocks",
+      "metric": "basic_blocks",
+      "passed": true,
+      "subsystem": "structural recovery",
+      "threshold": "measurement remains complete (1.0)"
+    },
+    {
+      "baseline": 1.0,
+      "candidate": 1.0,
+      "delta": 0.0,
+      "evidence": "structure.json",
+      "gate_id": "structural.control_flow_edges",
+      "metric": "control_flow_edges",
+      "passed": true,
+      "subsystem": "structural recovery",
+      "threshold": "measurement remains complete (1.0)"
+    },
+    {
+      "baseline": 1,
+      "candidate": 2,
+      "delta": 1,
+      "evidence": "structure.json",
+      "gate_id": "structural.organizations",
+      "metric": "canonical auto execution organizations",
+      "passed": true,
+      "subsystem": "VM diversification",
+      "threshold": ">= 2 for high and very-high"
+    },
+    {
+      "baseline": 0.0,
+      "candidate": 0.0,
+      "delta": 0.0,
+      "evidence": "constants.json",
+      "gate_id": "constants.final",
+      "metric": "final straightforward fixed-constant recovery",
+      "passed": true,
+      "subsystem": "constant recovery",
+      "threshold": "<= baseline and <= 10%"
+    },
+    {
+      "baseline": {
+        "lua51": {
+          "called_41_times": 1,
+          "never_called": 0
+        },
+        "luau": {
+          "called_41_times": 1,
+          "never_called": 0
+        }
+      },
+      "candidate": {
+        "lua51": {
+          "called_41_times": 1,
+          "never_called": 0
+        },
+        "luau": {
+          "called_41_times": 1,
+          "never_called": 0
+        }
+      },
+      "delta": null,
+      "evidence": "packing.json",
+      "gate_id": "packing.cache",
+      "metric": "lazy decode count",
+      "passed": true,
+      "subsystem": "packing/cache",
+      "threshold": "1 when used, 0 when unused"
+    },
+    {
+      "baseline": {
+        "direct": 6.075329420453213,
+        "final": 4.7408089292906075
+      },
+      "candidate": {
+        "direct": 6.075093283582089,
+        "final": 4.869812153424036
+      },
+      "delta": {
+        "direct": -0.00023613687112344905,
+        "final": 0.12900322413342824
+      },
+      "evidence": "packing.json",
+      "gate_id": "packing.explicit-cost",
+      "metric": "explicit packed output premium",
+      "passed": true,
+      "subsystem": "packing/cache",
+      "threshold": "direct source <= baseline; final output <= baseline + 0.25 percentage points"
+    },
+    {
+      "baseline": null,
+      "candidate": "750/750",
+      "delta": null,
+      "evidence": "metamorphic.json",
+      "gate_id": "metamorphic.matrix",
+      "metric": "all profile/variant runtime checks",
+      "passed": true,
+      "subsystem": "metamorphic correctness",
+      "threshold": "all pass; >= 750 checks"
+    },
+    {
+      "baseline": 0,
+      "candidate": 0,
+      "delta": null,
+      "evidence": "audit.json",
+      "gate_id": "audit.stable-fingerprints",
+      "metric": "known stable runtime fingerprints",
+      "passed": true,
+      "subsystem": "output audit",
+      "threshold": "0"
+    },
+    {
+      "baseline": 0.0,
+      "candidate": 0.0,
+      "delta": 0,
+      "evidence": "audit.json",
+      "gate_id": "audit.constants",
+      "metric": "final straightforward constants",
+      "passed": true,
+      "subsystem": "output audit",
+      "threshold": "0%"
+    },
+    {
+      "baseline": null,
+      "candidate": {
+        "duplicates": 0,
+        "layout_tests": 0,
+        "unused_config": [],
+        "unused_profile": []
+      },
+      "delta": null,
+      "evidence": "complexity.json",
+      "gate_id": "complexity.audit",
+      "metric": "unused fields/duplicates/layout tests",
+      "passed": true,
+      "subsystem": "complexity",
+      "threshold": "all empty"
+    },
+    {
+      "baseline": null,
+      "candidate": {
+        "checks": 202,
+        "passed": true
+      },
+      "delta": null,
+      "evidence": "tests.json",
+      "gate_id": "tests.unit",
+      "metric": "unit checks",
+      "passed": true,
+      "subsystem": "test gates",
+      "threshold": "pass and >= 190"
+    },
+    {
+      "baseline": null,
+      "candidate": {
+        "checks": 55,
+        "passed": true
+      },
+      "delta": null,
+      "evidence": "tests.json",
+      "gate_id": "tests.differential",
+      "metric": "differential checks",
+      "passed": true,
+      "subsystem": "test gates",
+      "threshold": "pass and >= 55"
+    },
+    {
+      "baseline": null,
+      "candidate": {
+        "checks": 400,
+        "passed": true
+      },
+      "delta": null,
+      "evidence": "tests.json",
+      "gate_id": "tests.fuzz",
+      "metric": "fuzz checks",
+      "passed": true,
+      "subsystem": "test gates",
+      "threshold": "pass and >= 400"
+    },
+    {
+      "baseline": null,
+      "candidate": {
+        "checks": 750,
+        "passed": true
+      },
+      "delta": null,
+      "evidence": "tests.json",
+      "gate_id": "tests.metamorphic",
+      "metric": "metamorphic checks",
+      "passed": true,
+      "subsystem": "test gates",
+      "threshold": "pass and >= 750"
+    },
+    {
+      "baseline": null,
+      "candidate": {
+        "compile": {
+          "passed": true
+        },
+        "ruff": {
+          "passed": true
+        }
+      },
+      "delta": null,
+      "evidence": "tests.json",
+      "gate_id": "tests.lint-compile",
+      "metric": "Ruff and Python compilation",
+      "passed": true,
+      "subsystem": "test gates",
+      "threshold": "both pass"
+    }
+  ],
+  "passed_gates": 29,
+  "release": "4.2.3",
+  "schema_version": 1,
+  "status": "pass"
+}
